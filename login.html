@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | LUMORA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+
+    <header class="auth-header">
+        <a href="index.html" class="logo">LUMORA<span>.</span></a>
+        <p>Premium Electronics Store</p>
+    </header>
+
+    <main class="auth-container">
+
+        <div class="auth-card">
+
+            <div class="auth-heading">
+                <p class="small-heading">WELCOME BACK</p>
+                <h1>Login to LUMORA</h1>
+                <p>Enter your details to continue shopping.</p>
+            </div>
+
+            <form id="loginForm">
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email address"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Enter your password"
+                        required
+                    >
+                </div>
+
+                <p id="loginMessage" class="form-message"></p>
+
+                <button type="submit" class="auth-btn">
+                    Login →
+                </button>
+
+            </form>
+
+            <div class="auth-footer">
+                <p>Don't have an account?
+                    <a href="signup.html">Create Account</a>
+                </p>
+            </div>
+
+        </div>
+
+        <p class="auth-bottom-text">
+            © 2026 LUMORA. Tech that moves you.
+        </p>
+
+    </main>
+
+</body>
+</html>
