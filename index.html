@@ -17,18 +17,17 @@
 
             <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
-                <li><a href="#products">Products</a></li>
+                <li><a href="product.html">Products</a></li>
                 <li><a href="#categories">Categories</a></li>
             </ul>
 
             <div class="nav-actions">
-                <input type="text" placeholder="Search products..." class="search-box">
+               <input type="text" placeholder="Search products..." class="search-box" id="searchInput">
+               <button id="searchBtn">Search</button>
 
-                <a href="cart.html" class="cart-link">
-                    🛒 Cart <span class="cart-count">0</span>
-                </a>
+               <a href="cart.html">Cart (<span id="cartCount">0</span>)</a>
 
-                <button class="logout-btn">Logout</button>
+                <button class="logout-btn" id="logoutBtn">Logout</button>
             </div>
 
         </nav>
@@ -99,7 +98,7 @@
                     <h2>Featured Products</h2>
                 </div>
 
-                <a href="#products" class="view-all">View All →</a>
+                <a href="product.html" class="view-all">View All →</a>
             </div>
 
             <div class="product-grid">
@@ -112,7 +111,7 @@
                         <h3>Wireless Headphones</h3>
                         <div class="product-bottom">
                             <span class="price">₦45,000</span>
-                            <button class="add-btn">+ Add</button>
+                            <button class="add-btn" id="addBtn1">+ Add</button>
                         </div>
                     </div>
                 </div>
@@ -126,7 +125,7 @@
                         <h3>Premium Smartphone</h3>
                         <div class="product-bottom">
                             <span class="price">₦350,000</span>
-                            <button class="add-btn">+ Add</button>
+                            <button class="add-btn" id="addBtn2">+ Add</button>
                         </div>
                     </div>
                 </div>
@@ -140,7 +139,7 @@
                         <h3>Modern Laptop</h3>
                         <div class="product-bottom">
                             <span class="price">₦850,000</span>
-                            <button class="add-btn">+ Add</button>
+                            <button class="add-btn" id="addBtn3">+ Add</button>
                         </div>
                     </div>
                 </div>
@@ -154,7 +153,7 @@
                         <h3>Classic Smartwatch</h3>
                         <div class="product-bottom">
                             <span class="price">₦75,000</span>
-                            <button class="add-btn">+ Add</button>
+                            <button class="add-btn" id="">+ Add</button>
                         </div>
                     </div>
                 </div>
@@ -173,5 +172,7 @@
         <p>© 2026 LUMORA. All rights reserved.</p>
     </footer>
 
+
+    <script src="script.js"></script>
 </body>
 </html>
